@@ -207,6 +207,20 @@
     background: color-mix(in srgb, var(--color-ok) 9%, var(--color-surface));
     border: 1px solid color-mix(in srgb, var(--color-ok) 28%, var(--color-line));
   }
+  /* Availability: the one green highlight on the page */
+  .avail-badge {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    padding: 0.3rem 0.75rem; border-radius: 999px;
+    font-size: 0.8125rem; font-weight: 600;
+    color: var(--color-ok);
+    background: color-mix(in srgb, var(--color-ok) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-ok) 35%, transparent);
+    box-shadow: 0 0 24px -8px color-mix(in srgb, var(--color-ok) 60%, transparent);
+  }
+  .card.card-avail {
+    border-color: color-mix(in srgb, var(--color-ok) 40%, var(--color-line));
+    background: linear-gradient(180deg, color-mix(in srgb, var(--color-ok) 9%, var(--color-surface-2)), var(--color-surface));
+  }
   .ping { position: relative; width: 0.5rem; height: 0.5rem; border-radius: 999px; background: var(--color-ok); }
   .ping::after {
     content: ''; position: absolute; inset: 0; border-radius: inherit; background: var(--color-ok);

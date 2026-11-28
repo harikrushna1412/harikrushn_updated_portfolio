@@ -15,7 +15,7 @@ const focus = [
 const facts = [
   { label: 'Based in', value: profile.location },
   { label: 'Current role', value: `${profile.role}, ${profile.company}` },
-  { label: 'Notice period', value: profile.notice },
+  { label: 'Availability', value: profile.availability, highlight: true },
   { label: 'Education', value: 'B.E. IT · CGPA 8.88' },
 ];
 
@@ -85,9 +85,12 @@ export default function About() {
 
             <dl className="mt-10 grid grid-cols-2 gap-3 max-w-xl">
               {facts.map((f, i) => (
-                <Lift key={f.label} delay={200 + i * 70} className="card p-4">
+                <Lift key={f.label} delay={200 + i * 70} className={`card p-4 ${f.highlight ? 'card-avail' : ''}`}>
                   <dt className="mono text-[0.68rem] uppercase tracking-wider text-faint">{f.label}</dt>
-                  <dd className="mt-1.5 text-sm font-medium text-ink">{f.value}</dd>
+                  <dd className={`mt-1.5 text-sm font-medium ${f.highlight ? 'text-ok inline-flex items-center gap-2' : 'text-ink'}`}>
+                    {f.highlight && <span className="ping" aria-hidden="true" />}
+                    {f.value}
+                  </dd>
                 </Lift>
               ))}
             </dl>

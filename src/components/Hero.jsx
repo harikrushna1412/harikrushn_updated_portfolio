@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { LuArrowRight, LuMail, LuPhone, LuMapPin, LuSparkles, LuBriefcase } from 'react-icons/lu';
+import { LuArrowRight, LuMail, LuPhone, LuMapPin, LuSparkles, LuBriefcase, LuZap } from 'react-icons/lu';
 import { SiFlutter, SiDart, SiFirebase } from 'react-icons/si';
 import { Stage, BlurIn, Words } from './Motion';
 import { profile } from '../data/profile';
@@ -169,7 +169,7 @@ export default function Hero() {
           <BlurIn>
             <span className="pill-status">
               <span className="ping" aria-hidden="true" />
-              Open to senior Flutter roles · {profile.location}
+              Open to senior Flutter roles · <strong className="font-semibold text-ok">{profile.availability}</strong>
             </span>
           </BlurIn>
 
@@ -225,10 +225,10 @@ export default function Hero() {
             </a>
           </BlurIn>
 
-          <BlurIn delay={940} className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-faint">
+          <BlurIn delay={940} className="mt-8 flex flex-wrap gap-x-6 gap-y-3 items-center text-sm text-faint">
             <span className="inline-flex items-center gap-1.5"><LuMapPin aria-hidden="true" /> {profile.location}</span>
             <span className="inline-flex items-center gap-1.5"><LuBriefcase aria-hidden="true" /> {profile.company}</span>
-            <span className="inline-flex items-center gap-1.5">Notice period: {profile.notice}</span>
+            <span className="avail-badge"><LuZap aria-hidden="true" /> {profile.availability}, no notice period</span>
           </BlurIn>
         </Stage>
       </div>

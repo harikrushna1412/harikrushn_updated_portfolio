@@ -44,7 +44,8 @@ export default function Contact() {
               <span className="block text-aurora">Let&rsquo;s ship it together.</span>
             </BlurIn>
             <BlurIn delay={240} as="p" className="section-lead mt-5 mx-auto">
-              Open to senior Flutter roles and AI-driven app projects. Tell me what
+              Open to senior Flutter roles and AI-driven app projects, and{' '}
+              <strong className="text-ok font-semibold">available to join immediately</strong>. Tell me what
               you&rsquo;re building and I&rsquo;ll get back to you.
             </BlurIn>
             <BlurIn delay={340} className="mt-8 flex flex-col items-center gap-4">

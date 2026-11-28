@@ -10,7 +10,7 @@ export const profile = {
   role: 'Senior Flutter Developer',
   company: 'Square Infosoft',
   location: 'Gujarat, India',
-  notice: '30 days',
+  availability: 'Immediate joiner',
   email: 'harikrushn1412@gmail.com',
   phone: '+91 63537 42254',
   phoneHref: 'tel:+916353742254',

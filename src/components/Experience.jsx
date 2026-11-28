@@ -1,12 +1,12 @@
-import { LuGraduationCap } from 'react-icons/lu';
+import { LuGraduationCap, LuZap } from 'react-icons/lu';
 import { Stage, Lift } from './Motion';
 import SectionHeader from './SectionHeader';
 
 const role = {
   title: 'Senior Flutter Developer',
   org: 'Square Infosoft',
-  period: 'Jun 2022 — Present',
-  meta: 'Gujarat, India · Notice period: 30 days',
+  period: 'Jan 2022 — Present',
+  meta: 'Gujarat, India',
   points: [
     'Lead development of production apps for Android, iOS and the web from a single Flutter codebase',
     'Architected PhotoSpot end to end: Flutter apps, a Next.js web app and a Node.js backend on Firebase',
@@ -49,7 +49,10 @@ export default function Experience() {
                 {role.title} <span className="text-muted font-normal">@</span>{' '}
                 <span className="text-aurora">{role.org}</span>
               </h3>
-              <p className="mt-1 text-sm text-faint">{role.meta}</p>
+              <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
+                <p className="text-sm text-faint">{role.meta}</p>
+                <span className="avail-badge"><LuZap aria-hidden="true" /> Immediate joiner</span>
+              </div>
 
               <ul className="mt-6 space-y-3">
                 {role.points.map((pt, j) => (
